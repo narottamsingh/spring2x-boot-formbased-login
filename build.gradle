@@ -1,0 +1,29 @@
+plugins {
+    id 'org.springframework.boot' version '2.7.18' // Spring Boot Plugin
+    id 'io.spring.dependency-management' version '1.1.3' // Dependency Management Plugin
+    id 'java' // Java Plugin
+}
+
+group = 'com.example'
+version = '1.0-SNAPSHOT'
+sourceCompatibility = '17' // or Java 8 or newer based on your setup
+
+repositories {
+    mavenCentral() // Fetch dependencies from Maven Central
+}
+
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-web' // Spring Web
+    implementation 'org.springframework.boot:spring-boot-starter-security' // Spring Security
+
+//    implementation 'org.springframework.boot:spring-boot-starter-thymeleaf' // Thymeleaf for templates
+
+    // Tomcat Embedded JSP Support
+    implementation 'org.apache.tomcat.embed:tomcat-embed-jasper'
+
+    // JSP Tag Libraries (JSTL)
+    implementation 'javax.servlet:jstl'
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-test' // Testing
+
+}
